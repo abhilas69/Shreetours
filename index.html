@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreetours | Premium Travel & Car Rentals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Shree<span>tours</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#book-now">Calculate Fare</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#book-now" class="nav-cta">Plan Tour</a>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-sub">Luxury Car Rentals & Tailored Journeys</span>
+            <h1>Explore India <br>In Absolute Comfort</h1>
+            <p>From the mystical temples of Odisha to the golden deserts of Rajasthan, experience premium travel designed around you.</p>
+            <div class="hero-btns">
+                <a href="#book-now" class="btn-primary">Book Luxury Rental</a>
+                <a href="#destinations" class="btn-secondary">Explore Places</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="book-now" class="booking-section">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Calculate Your <br>Tour Fare</h2>
+                    <p>Select your fleet, pick your dream destination, and see your exact route pricing instantly. No hidden fees, just pure premium service.</p>
+                    <div class="features-list">
+                        <div class="feat-item">✓ Experienced Professional Drivers</div>
+                        <div class="feat-item">✓ 24/7 Roadside Assistance</div>
+                        <div class="feat-item">✓ Fully Insured Clean Fleet</div>
+                    </div>
+                </div>
+                
+                <form class="booking-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="car-type">Select Fleet / Car Type</label>
+                        <select id="car-type" required>
+                            <option value="" disabled selected>Choose your ride...</option>
+                            <option value="sedan">Premium Sedan (Dzire/Etios) - ₹12/km</option>
+                            <option value="suv">Luxury SUV (Ertiga/Innova) - ₹18/km</option>
+                            <option value="crypto">Off-Road Specialist (Thar) - ₹22/km</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Choose Destination</label>
+                        <select id="destination" required>
+                            <option value="" disabled selected>Where to?</option>
+                            <optgroup label="Odisha Destinations">
+                                <option value="puri">Puri (Golden Beach & Temple)</option>
+                                <option value="konark">Konark (Sun Temple Eco Retreat)</option>
+                                <option value="chilika">Chilika Lagoon (Satapada)</option>
+                            </optgroup>
+                            <optgroup label="Incredible India">
+                                <option value="agra">Agra (Taj Mahal Heritage)</option>
+                                <option value="varanasi">Varanasi (Spiritual Ghats)</option>
+                                <option value="jaipur">Jaipur (The Pink City)</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="passengers">No. of Passengers</label>
+                            <input type="number" id="passengers" min="1" max="12" placeholder="e.g. 4" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travel-date">Travel Date</label>
+                            <input type="date" id="travel-date" required>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-submit">Calculate Route & Price</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="destinations-section">
+        <div class="section-header">
+            <span>Curated Packages</span>
+            <h2>Popular Expeditions</h2>
+        </div>
+
+        <div class="destinations-grid">
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.-8jNp0Rc5-ptS2UlBKiiGQHaEo?pid=Api&P=0&h=180" alt="Puri Jagannath">
+                    <span class="location-tag">Odisha</span>
+                </div>
+                <div class="card-details">
+                    <h3>Puri Heritage & Beaches</h3>
+                    <p>Delve into the spiritual heart of the East Coast. Experience sea breezes mixed with divine chants.</p>
+                    <div class="card-meta">
+                        <span class="rent-tag">Car Rent Only</span>
+                        <a href="#book-now" class="card-link">Select Route →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.jrxwABm1zAQ7ndk9amZbcgHaE8?pid=Api&P=0&h=180" alt="Konark Temple">
+                    <span class="location-tag">Odisha</span>
+                </div>
+                <div class="card-details">
+                    <h3>Konark Architecture Tour</h3>
+                    <p>Marvel at the stone-carved poetry of the Sun Temple. Best experienced with a scenic Marine Drive cruise.</p>
+                    <div class="card-meta">
+                        <span class="rent-tag">Car Rent Only</span>
+                        <a href="#book-now" class="card-link">Select Route →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.qLVnsl6tH0lLIKeL-Tbn6AHaEK?pid=Api&P=0&h=180" alt="Chilika Lake">
+                    <span class="location-tag">Odisha</span>
+                </div>
+                <div class="card-details">
+                    <h3>Chilika & Satapada Cruise</h3>
+                    <p>Drive down to Asia's largest brackish water lagoon to catch a glimpse of the rare Irrawaddy dolphins.</p>
+                    <div class="card-meta">
+                        <span class="rent-tag">Car Rent Only</span>
+                        <a href="#book-now" class="card-link">Select Route →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=600&q=80" alt="Taj Mahal">
+                    <span class="location-tag">India</span>
+                </div>
+                <div class="card-details">
+                    <h3>The Taj Heritage Trail</h3>
+                    <p>A classic luxury drive straight to Agra to view the timeless monument of eternal white marble.</p>
+                    <div class="card-meta">
+                        <span class="rent-tag">Car Rent Only</span>
+                        <a href="#book-now" class="card-link">Select Route →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-box">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.Wb9wcDoB_CXoKw0SnxJMewHaE_?pid=Api&P=0&h=180" alt="Jaipur Palace">
+                    <span class="location-tag">India</span>
+                </div>
+                <div class="card-details">
+                    <h3>Jaipur Pink City Palace</h3>
+                    <p>Traverse through majestic fortresses, royal palaces, and vibrant artisan markets of Rajasthan.</p>
+                    <div class="card-meta">
+                        <span class="rent-tag">Car Rent Only</span>
+                        <a href="#book-now" class="card-link">Select Route →</a>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container small-container">
+            <div class="section-header text-center">
+                <span>Get In Touch</span>
+                <h2>Connect With Our Concierge</h2>
+                <p>Have custom route planning questions? Drop your message below.</p>
+            </div>
+            
+            <form class="contact-form" onsubmit="return false;">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="name@domain.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell us about your custom route requirements..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Shree<span>tours</span></div>
+            <p>&copy; 2022 Shreetours Private Ltd. Crafted for premium road journeys across India.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
